@@ -333,8 +333,8 @@ github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI
 github.com/mattn/go-runewidth v0.0.16 h1:E5ScNMtiwvlvB5paMFdw9p4kSQzbXFikJ5SQO6TULQc=
 github.com/mattn/go-runewidth v0.0.16/go.mod h1:Jdepj2loyihRzMpdS35Xk/zdY8IAYHsh153qUoGf23w=
 github.com/matttproud/golang_protobuf_extensions v1.0.1/go.mod h1:D8He9yQNgCq6Z5Ld7szi9bcBfOoFv/3dc6xSMkL2PC0=
-github.com/mcanevet/bmclib/v2 v2.3.6-0.20261216143846-3cff9ac7b8cf h1:5T0J2DrmnLi+N7ra5jaT47iMu14JLsqQ01m6IT5zsx4=
-github.com/mcanevet/bmclib/v2 v2.3.6-0.20261216143846-3cff9ac7b8cf/go.mod h1:2yNWtYHLRsoTZ9RGW1YMHjD2egEQtZ2FubSS2svfkQc=
+github.com/mcanevet/bmclib/v2 v2.3.6-0.20261216150107-dd0b7ce2dcf1 h1:y9I30UB1RzwUL2ZX3xel1KQGZY2E1BLmsNHOPIfqqWM=
+github.com/mcanevet/bmclib/v2 v2.3.6-0.20261216150107-dd0b7ce2dcf1/go.mod h1:2yNWtYHLRsoTZ9RGW1YMHjD2egEQtZ2FubSS2svfkQc=
 github.com/mdlayher/packet v1.1.2 h1:3Up1NG6LZrsgDVn6X4L9Ge/iyRyxFEFD9o6Pr3Q1nQY=
 github.com/mdlayher/packet v1.1.2/go.mod h1:GEu1+n9sG5VtiRE4SydOmX5GTwyyYlteZiFU+x0kew4=
 github.com/mdlayher/socket v0.5.1 h1:VZaqt6RkGkt2OE9l3GcC6nZkqD3xKeQLyfleW/uBcos=
